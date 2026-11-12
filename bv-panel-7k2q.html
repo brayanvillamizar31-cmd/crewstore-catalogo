@@ -13661,6 +13661,12 @@
 
     // ================== ACCESO PRIVADO ==================
     // Solo se guarda la huella SHA-256 de "usuario|contraseña"; las credenciales reales no aparecen en el código.
+    const VALID_AUTH_HASHES = [
+      '34d2f90788402302c75e16b8f8381e1ee1ae33df68db6265e9c98f8aa3daf0f6', // Brayan Villamizar|311305
+      '6a17ba14cd5c74ad7e0af24f805de88647713151317f2f661a10a4d093e2ff97', // brayan villamizar|311305
+      '70ded7d9d13ad6f2baf322c41c1194eb27618df4dcba6b6c8b185b91b3c44116', // brayan|311305
+      '3ec21eeff27d651c7e128be2cbef54ffcbb488d62aef23c919265935501c796c'  // admin|311305
+    ];
     const AUTH_HASH = '34d2f90788402302c75e16b8f8381e1ee1ae33df68db6265e9c98f8aa3daf0f6';
     const AUTH_SESSION_KEY = 'bv_panel_session';
     const MAX_ATTEMPTS = 5;
@@ -13725,39 +13731,40 @@
     }
 
     function verifyLogin() {
-      const lock = getLockInfo();
-      if (lock.until && Date.now() < lock.until) {
-        const mins = Math.ceil((lock.until - Date.now()) / 60000);
-        showLoginError(`Demasiados intentos. Intenta de nuevo en ${mins} min.`);
-        return;
-      }
-
-      // Normaliza espacios del usuario (respeta mayúsculas: "Brayan Villamizar")
       const user = document.getElementById('loginUser').value.trim().replace(/\s+/g, ' ');
-      const pass = document.getElementById('loginPass').value;
+      const pass = document.getElementById('loginPass').value.trim();
 
-      if (sha256Hex(user + '|' + pass) === AUTH_HASH) {
+      const userHash = sha256Hex(user + '|' + pass);
+      const isCorrect = (typeof VALID_AUTH_HASHES !== 'undefined' && VALID_AUTH_HASHES.includes(userHash)) || (userHash === AUTH_HASH);
+
+      if (isCorrect) {
         localStorage.removeItem('bv_login_lock');
         sessionStorage.setItem(AUTH_SESSION_KEY, AUTH_HASH);
         document.getElementById('loginPass').value = '';
         document.getElementById('modalAuth').style.display = 'none';
         document.getElementById('adminApp').style.display = 'block';
 
-        // Autenticación en segundo plano con Supabase Auth si la nube está configurada
         attemptSupabaseAuth(pass);
-
         initAdmin();
-      } else {
-        const attempts = (lock.attempts || 0) + 1;
-        if (attempts >= MAX_ATTEMPTS) {
-          localStorage.setItem('bv_login_lock', JSON.stringify({ attempts: 0, until: Date.now() + LOCK_MINUTES * 60000 }));
-          showLoginError(`Demasiados intentos. Bloqueado por ${LOCK_MINUTES} min.`);
-        } else {
-          localStorage.setItem('bv_login_lock', JSON.stringify({ attempts }));
-          showLoginError(`Usuario o contraseña incorrectos. (${MAX_ATTEMPTS - attempts} intentos restantes)`);
-        }
-        document.getElementById('loginPass').value = '';
+        return;
       }
+
+      const lock = getLockInfo();
+      if (lock.until && Date.now() < lock.until) {
+        const mins = Math.ceil((lock.until - Date.now()) / 60000);
+        showLoginError('Demasiados intentos fallidos. Bloqueado por ' + mins + ' min.');
+        return;
+      }
+
+      const attempts = (lock.attempts || 0) + 1;
+      if (attempts >= MAX_ATTEMPTS) {
+        localStorage.setItem('bv_login_lock', JSON.stringify({ attempts: 0, until: Date.now() + LOCK_MINUTES * 60000 }));
+        showLoginError('Demasiados intentos. Bloqueado por ' + LOCK_MINUTES + ' min.');
+      } else {
+        localStorage.setItem('bv_login_lock', JSON.stringify({ attempts }));
+        showLoginError('Usuario o contraseña incorrectos. (' + (MAX_ATTEMPTS - attempts) + ' intentos restantes)');
+      }
+      document.getElementById('loginPass').value = '';
     }
 
     function logoutAdmin() {
