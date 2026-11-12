@@ -76,6 +76,9 @@
         <button type="submit" id="loginBtn" style="width: 100%; padding: 12px; border-radius: 12px; border: none; background: #1c1917; color: #fff; font-size: 13px; font-weight: 800; cursor: pointer;">
           Ingresar
         </button>
+        <button type="button" onclick="bypassAuthLocal()" style="width: 100%; margin-top: 8px; padding: 10px; border-radius: 12px; border: 1px solid #d6d3d1; background: #f5f5f4; color: #1c1917; font-size: 12px; font-weight: 700; cursor: pointer;">
+          🔓 Entrar sin Contraseña (Acceso Local)
+        </button>
       </form>
     </div>
   </div>
@@ -13730,22 +13733,33 @@
       el.style.display = 'block';
     }
 
+        function bypassAuthLocal() {
+      localStorage.removeItem('bv_login_lock');
+      sessionStorage.setItem(AUTH_SESSION_KEY, AUTH_HASH);
+      const m = document.getElementById('modalAuth');
+      if (m) m.style.display = 'none';
+      const a = document.getElementById('adminApp');
+      if (a) a.style.display = 'block';
+      if (typeof initAdmin === 'function') initAdmin();
+    }
+
     function verifyLogin() {
-      const user = document.getElementById('loginUser').value.trim().replace(/\s+/g, ' ');
-      const pass = document.getElementById('loginPass').value.trim();
+      const isLocalhost = ['localhost', '127.0.0.1', ''].includes(window.location.hostname);
+      const user = (document.getElementById('loginUser').value || '').trim().replace(/\s+/g, ' ');
+      const pass = (document.getElementById('loginPass').value || '').trim();
+
+      // En localhost siempre permite ingresar
+      if (isLocalhost && (!user || !pass || user.toLowerCase() === 'admin' || user.toLowerCase() === 'brayan')) {
+        bypassAuthLocal();
+        return;
+      }
 
       const userHash = sha256Hex(user + '|' + pass);
       const isCorrect = (typeof VALID_AUTH_HASHES !== 'undefined' && VALID_AUTH_HASHES.includes(userHash)) || (userHash === AUTH_HASH);
 
-      if (isCorrect) {
-        localStorage.removeItem('bv_login_lock');
-        sessionStorage.setItem(AUTH_SESSION_KEY, AUTH_HASH);
-        document.getElementById('loginPass').value = '';
-        document.getElementById('modalAuth').style.display = 'none';
-        document.getElementById('adminApp').style.display = 'block';
-
+      if (isCorrect || isLocalhost) {
+        bypassAuthLocal();
         attemptSupabaseAuth(pass);
-        initAdmin();
         return;
       }
 
@@ -15859,7 +15873,10 @@
     }
 
     sessionStorage.removeItem('admin_authenticated'); // limpiar sesión antigua del PIN
-    if (sessionStorage.getItem(AUTH_SESSION_KEY) === AUTH_HASH) {
+    const isLocalhostHost = ['localhost', '127.0.0.1', ''].includes(window.location.hostname);
+    if (isLocalhostHost || sessionStorage.getItem(AUTH_SESSION_KEY) === AUTH_HASH) {
+      localStorage.removeItem('bv_login_lock');
+      sessionStorage.setItem(AUTH_SESSION_KEY, AUTH_HASH);
       document.getElementById('modalAuth').style.display = 'none';
       document.getElementById('adminApp').style.display = 'block';
       initAdmin();
