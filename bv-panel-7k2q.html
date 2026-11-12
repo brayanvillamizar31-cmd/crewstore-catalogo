@@ -15263,10 +15263,6 @@
       renderAnalyticsCharts();
     }
 
-      calculateBasketOffer();
-      renderAnalyticsCharts();
-    }
-
     function calculateBasketOffer() {
       const id1 = Number(document.getElementById('basketProd1')?.value) || (state.products[0]?.id || 1);
       const id2 = Number(document.getElementById('basketProd2')?.value) || (state.products[1]?.id || 1);
