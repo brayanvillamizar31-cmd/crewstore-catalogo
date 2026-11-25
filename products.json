@@ -13080,5 +13080,34 @@
       "products/item_475_2.jpg"
     ],
     "editorialImage": null
+  },
+  {
+    "id": 476,
+    "code": "REF-476",
+    "name": "Camiseta Dama Atlético Bucaramanga Fucsia y Lila 476",
+    "category": "Atlético Bucaramanga",
+    "supplierPrice": 70000,
+    "salePrice": 85000,
+    "marginPercent": 17,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Fucsia",
+      "Lila"
+    ],
+    "image": "products/item_476_1.jpg",
+    "images": [
+      "products/item_476_1.jpg",
+      "products/item_476_2.jpg",
+      "products/item_476_3.jpg"
+    ],
+    "editorialImage": "products/item_476_2.jpg"
   }
 ]
