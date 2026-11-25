@@ -12866,5 +12866,35 @@ window.CATALOG_PRODUCTS = [
       "products/item_468_3.jpg"
     ],
     "editorialImage": null
+  },
+  {
+    "id": 469,
+    "code": "REF-469",
+    "name": "Camiseta FC Barcelona Local 26 27 Versión Player 469",
+    "category": "Fútbol & Retro",
+    "supplierPrice": 65000,
+    "salePrice": 80000,
+    "marginPercent": 19,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Azul",
+      "Grana",
+      "Amarillo"
+    ],
+    "image": "products/item_469_1.jpg",
+    "images": [
+      "products/item_469_1.jpg",
+      "products/item_469_2.jpg",
+      "products/item_469_3.jpg"
+    ],
+    "editorialImage": null
   }
 ];
