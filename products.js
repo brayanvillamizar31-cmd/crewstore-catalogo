@@ -12839,5 +12839,32 @@ window.CATALOG_PRODUCTS = [
       "products/item_467.jpg"
     ],
     "editorialImage": null
+  },
+  {
+    "id": 468,
+    "code": "REF-468",
+    "name": "Conjunto Impermeable PSG Negro Nike 468",
+    "category": "Conjuntos & Streetwear",
+    "supplierPrice": 115000,
+    "salePrice": 130000,
+    "marginPercent": 13,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "S",
+      "M",
+      "XL"
+    ],
+    "colors": [
+      "Negro",
+      "Blanco"
+    ],
+    "image": "products/item_468_1.jpg",
+    "images": [
+      "products/item_468_1.jpg",
+      "products/item_468_2.jpg",
+      "products/item_468_3.jpg"
+    ],
+    "editorialImage": null
   }
 ];
