@@ -13143,5 +13143,32 @@
       "products/item_477_8.jpg"
     ],
     "editorialImage": "products/item_477_2.jpg"
+  },
+  {
+    "id": 478,
+    "code": "REF-478",
+    "name": "Buzo Retro Atlético Bucaramanga Cerveza Cristal Oro #10 478",
+    "category": "Atlético Bucaramanga",
+    "supplierPrice": 85000,
+    "salePrice": 100000,
+    "marginPercent": 15,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Negro",
+      "Amarillo"
+    ],
+    "image": "products/item_478_1.jpg",
+    "images": [
+      "products/item_478_1.jpg",
+      "products/item_478_2.jpg"
+    ],
+    "editorialImage": "products/item_478_2.jpg"
   }
 ]
