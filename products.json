@@ -12953,5 +12953,34 @@
       "products/item_471.jpg"
     ],
     "editorialImage": null
+  },
+  {
+    "id": 472,
+    "code": "REF-472",
+    "name": "Camiseta Retro América de Cali Colombiana Adidas Originals 472",
+    "category": "Fútbol & Retro",
+    "supplierPrice": 55000,
+    "salePrice": 70000,
+    "marginPercent": 21,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Rojo",
+      "Blanco"
+    ],
+    "image": "products/item_472_1.jpg",
+    "images": [
+      "products/item_472_1.jpg",
+      "products/item_472_2.jpg",
+      "products/item_472_3.jpg",
+      "products/item_472_4.jpg"
+    ],
+    "editorialImage": null
   }
 ]
