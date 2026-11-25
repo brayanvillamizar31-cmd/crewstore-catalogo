@@ -1772,16 +1772,17 @@
       "products/item_67.jpg",
       "products/item_67_2.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Camiseta Arquero Bucaramanga Rivalo Quintana #1 Negra 067",
+    "marginPercent": 20,
+    "name": "Camiseta Atlético Bucaramanga Rivalo 2025 Negra 1.1 (Dama y Caballero) 067",
     "salePrice": 75000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 60000
   },
   {
     "active": true,
@@ -1797,18 +1798,20 @@
     "image": "products/item_68.jpg",
     "images": [
       "products/item_68.jpg",
+      "products/item_68_3.jpg",
       "products/item_68_2.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Camiseta Arquero Bucaramanga Rivalo Quintana #1 Blanca 068",
+    "marginPercent": 20,
+    "name": "Camiseta Atlético Bucaramanga Rivalo 2025 Blanca 1.1 (Dama y Caballero) 068",
     "salePrice": 75000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 60000
   },
   {
     "active": true,
@@ -1825,16 +1828,17 @@
     "images": [
       "products/item_69.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Camiseta Atlético Bucaramanga Rivalo Amarilla Modelo 069",
+    "marginPercent": 20,
+    "name": "Camiseta Atlético Bucaramanga Rivalo 2025 Amarilla Local 1.1 (Dama y Caballero) 069",
     "salePrice": 75000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 60000
   },
   {
     "active": true,
@@ -1851,16 +1855,17 @@
     "images": [
       "products/item_70.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Camiseta Arquero Atlético Bucaramanga Rivalo Morada 070",
+    "marginPercent": 20,
+    "name": "Camiseta Atlético Bucaramanga Rivalo 2025 Morada Libertadores 1.1 (Dama y Caballero) 070",
     "salePrice": 75000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 60000
   },
   {
     "active": true,
@@ -13201,5 +13206,32 @@
       "2XL"
     ],
     "supplierPrice": 55000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Atlético Bucaramanga",
+    "code": "REF-480",
+    "colors": [
+      "Verde",
+      "Verde Lima"
+    ],
+    "editorialImage": null,
+    "id": 480,
+    "image": "products/item_480.jpg",
+    "images": [
+      "products/item_480.jpg"
+    ],
+    "marginPercent": 20,
+    "name": "Camiseta Atlético Bucaramanga Rivalo 2025 Verde Libertadores 1.1 (Dama y Caballero) 480",
+    "salePrice": 75000,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 60000
   }
 ]
