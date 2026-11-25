@@ -12896,5 +12896,33 @@ window.CATALOG_PRODUCTS = [
       "products/item_469_3.jpg"
     ],
     "editorialImage": null
+  },
+  {
+    "id": 470,
+    "code": "REF-470",
+    "name": "Conjunto Impermeable Real Madrid Blanco y Beige Adidas 470",
+    "category": "Conjuntos & Streetwear",
+    "supplierPrice": 115000,
+    "salePrice": 130000,
+    "marginPercent": 13,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "S",
+      "XL",
+      "2XL"
+    ],
+    "colors": [
+      "Blanco",
+      "Beige",
+      "Gris Claro"
+    ],
+    "image": "products/item_470_1.jpg",
+    "images": [
+      "products/item_470_1.jpg",
+      "products/item_470_2.jpg",
+      "products/item_470_3.jpg"
+    ],
+    "editorialImage": null
   }
 ];
