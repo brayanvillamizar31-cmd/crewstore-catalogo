@@ -12924,5 +12924,31 @@
       "products/item_470_3.jpg"
     ],
     "editorialImage": null
+  },
+  {
+    "id": 471,
+    "code": "REF-471",
+    "name": "Camiseta Polo Dama Atlético Bucaramanga Lila y Blanca 471",
+    "category": "Atlético Bucaramanga",
+    "supplierPrice": 60000,
+    "salePrice": 75000,
+    "marginPercent": 25,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Lila",
+      "Blanco"
+    ],
+    "image": "products/item_471.jpg",
+    "images": [
+      "products/item_471.jpg"
+    ],
+    "editorialImage": null
   }
 ]
