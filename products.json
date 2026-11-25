@@ -12809,5 +12809,35 @@
       "products/item_466.jpg"
     ],
     "editorialImage": null
+  },
+  {
+    "id": 467,
+    "code": "REF-467",
+    "name": "Chaqueta Leoparda Atlético Bucaramanga para Niños 467",
+    "category": "Atlético Bucaramanga",
+    "supplierPrice": 55000,
+    "salePrice": 95000,
+    "marginPercent": 45,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "colors": [
+      "Gris",
+      "Negro",
+      "Verde",
+      "Amarillo"
+    ],
+    "image": "products/item_467.jpg",
+    "images": [
+      "products/item_467.jpg"
+    ],
+    "editorialImage": null
   }
 ]
