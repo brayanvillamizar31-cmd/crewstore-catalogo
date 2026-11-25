@@ -1908,16 +1908,17 @@ window.CATALOG_PRODUCTS = [
       "products/item_72_4.jpg",
       "products/item_72_5.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Camiseta Presentación Atlético Bucaramanga Lotto Negra 072",
-    "salePrice": 70000,
+    "marginPercent": 19,
+    "name": "Camiseta Visita Atlético Bucaramanga Lotto Negra 072",
+    "salePrice": 80000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 65000
   },
   {
     "active": true,
@@ -10561,16 +10562,17 @@ window.CATALOG_PRODUCTS = [
       "products/item_413.jpg",
       "products/item_413_2.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Camiseta Polo Atlético Bucaramanga Negra Rayas Lotto 387",
+    "marginPercent": 19,
+    "name": "Camiseta Polo Visita Atlético Bucaramanga Negra Rayas Lotto 387",
     "salePrice": 80000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 65000
   },
   {
     "active": true,
