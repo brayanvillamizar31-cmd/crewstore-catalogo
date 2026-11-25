@@ -11765,7 +11765,7 @@ window.CATALOG_PRODUCTS = [
       "14",
       "16"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 50000
   },
   {
     "active": true,
