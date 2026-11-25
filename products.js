@@ -11412,20 +11412,23 @@ window.CATALOG_PRODUCTS = [
     ],
     "editorialImage": null,
     "id": 418,
-    "image": "products/item_444.jpg",
+    "image": "products/item_418_grass.jpg",
     "images": [
+      "products/item_418_grass.jpg",
+      "products/item_418_collage.jpg",
       "products/item_444.jpg"
     ],
     "marginPercent": 45,
-    "name": "Camiseta Retro Atlético Bucaramanga Cristal Oro Blanca #10 418",
-    "salePrice": 80000,
+    "name": "Camiseta Retro Atlético Bucaramanga Cristal Oro Blanca #10 Patrick (Escudo en Tela) 418",
+    "salePrice": 75000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 60000
   },
   {
     "active": true,
