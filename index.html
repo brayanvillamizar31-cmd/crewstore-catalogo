@@ -1682,41 +1682,323 @@
     }
 
   
+    
     /* ==========================================================================
-       CHRISTMAS / HOLIDAY LUXURY EDITION 2026 (ELEGANTE, NADA MATACHINADO)
+       REDISEÑO MINIMALISTA & ELEGANTE MODO NAVIDAD 2026 (NADA MATACHINADO)
        ========================================================================== */
+    :root {
+      --bg-base: #060608;
+      --bg-surface: #0e0e12;
+      --bg-elevated: #14141a;
+      --bg-card: #0f0f14;
+      --border-subtle: rgba(255, 255, 255, 0.06);
+      --border-gold: rgba(212, 175, 55, 0.25);
+      --border-gold-bright: #d4af37;
+      --gold-primary: #d4af37;
+      --gold-light: #facc15;
+      --gold-glow: rgba(212, 175, 55, 0.2);
+    }
+
+    body {
+      background-color: var(--bg-base);
+    }
+
+    /* Anuncio superior limpio y distinguido */
     .holiday-announcement {
-      background: linear-gradient(90deg, #130306 0%, #060609 50%, #130306 100%) !important;
-      border-bottom: 1px solid rgba(212, 175, 55, 0.45) !important;
+      background: #000000 !important;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+      padding: 9px 16px !important;
+      font-size: 11px !important;
+      letter-spacing: 1.5px !important;
     }
-    .holiday-dot {
-      background: #ef4444 !important;
-      box-shadow: 0 0 10px #ef4444, 0 0 18px rgba(239, 68, 68, 0.6) !important;
+    .announcement-content {
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
     }
-    .holiday-tag-wrap {
-      border: 1px solid rgba(212, 175, 55, 0.55) !important;
-      background: rgba(185, 28, 28, 0.15) !important;
-      box-shadow: 0 0 16px rgba(185, 28, 28, 0.25) !important;
+    @media (max-width: 768px) {
+      .announcement-highlight, .announcement-wa { display: none; }
+      .announcement-content { justify-content: center; }
     }
-    .holiday-tag-text {
-      color: #fde047 !important;
-      font-weight: 800 !important;
-      letter-spacing: 1.2px !important;
+
+    /* Navbar boutique */
+    .navbar {
+      height: 70px;
+      background: rgba(6, 6, 8, 0.92) !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
     }
-    .brand-sub.holiday-sub {
-      color: #facc15 !important;
-      font-weight: 600 !important;
-      letter-spacing: 0.8px;
+    .brand-logo-wrap {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-primary);
+      box-shadow: 0 0 16px rgba(212, 175, 55, 0.25);
+      overflow: hidden;
+      flex-shrink: 0;
     }
-    #holidaySnowCanvas {
-      position: fixed;
-      top: 0;
-      left: 0;
+    .brand-logo-img {
       width: 100%;
       height: 100%;
-      pointer-events: none;
-      z-index: 9999;
-      opacity: 0.82;
+      object-fit: cover;
+      display: block;
+    }
+    .brand-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 800;
+      font-size: 19px;
+      letter-spacing: 0.5px;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+    .brand-sub.holiday-sub {
+      font-size: 11px;
+      color: var(--gold-primary) !important;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+
+    .btn-cart-nav {
+      background: #121218 !important;
+      border: 1px solid var(--border-gold) !important;
+      color: #ffffff !important;
+      border-radius: 9999px !important;
+      padding: 8px 18px !important;
+      font-size: 12px !important;
+      font-weight: 700 !important;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.5) !important;
+      transition: all 0.25s ease !important;
+    }
+    .btn-cart-nav:hover {
+      border-color: var(--gold-light) !important;
+      box-shadow: 0 0 20px rgba(212, 175, 55, 0.3) !important;
+      transform: translateY(-1px);
+    }
+    .btn-cart-nav .badge-count {
+      background: #b91c1c !important;
+      color: #ffffff !important;
+      box-shadow: 0 0 8px rgba(185, 28, 28, 0.6);
+    }
+
+    /* HERO EDITORIAL DE LUJO: LIMPIO, RESPIRO, ALTA GAMA */
+    .hero-luxury-holiday {
+      text-align: center;
+      padding: 48px 16px 36px 16px;
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .hero-holiday-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(185, 28, 28, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--gold-light);
+      font-family: 'Space Grotesk', monospace;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      padding: 6px 18px;
+      border-radius: 9999px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 24px rgba(212, 175, 55, 0.15);
+    }
+    .sparkle-star {
+      color: var(--gold-light);
+      font-size: 12px;
+    }
+    .hero-holiday-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(26px, 5vw, 44px);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.5px;
+      color: #ffffff;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero-holiday-subtitle {
+      font-size: 14px;
+      color: #a1a1aa;
+      line-height: 1.6;
+      max-width: 680px;
+      margin: 0 auto 24px auto;
+      font-weight: 400;
+    }
+    .hero-holiday-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .holiday-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #e4e4e7;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      transition: all 0.2s;
+    }
+    .holiday-pill:hover {
+      border-color: var(--border-gold);
+      background: rgba(212, 175, 55, 0.05);
+    }
+    @media (max-width: 640px) {
+      .hero-luxury-holiday { padding: 32px 12px 24px 12px; }
+      .hero-holiday-subtitle br { display: none; }
+      .holiday-pill { font-size: 11px; padding: 5px 12px; }
+    }
+
+    /* Buscador minimalista de alta gama */
+    .sticky-controls {
+      position: sticky;
+      top: 70px;
+      z-index: 30;
+      background: rgba(6, 6, 8, 0.94) !important;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      padding: 12px 0 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      margin-bottom: 24px;
+    }
+    .search-bar-wrap {
+      background: #0b0b0f !important;
+      border: 1px solid rgba(212, 175, 55, 0.25) !important;
+      border-radius: 9999px !important;
+      padding: 10px 20px !important;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.6) !important;
+      margin-bottom: 12px;
+      transition: all 0.25s ease;
+    }
+    .search-bar-wrap:focus-within {
+      border-color: var(--gold-light) !important;
+      box-shadow: 0 0 25px rgba(212, 175, 55, 0.2) !important;
+    }
+    .search-input {
+      font-size: 13px !important;
+      color: #ffffff;
+    }
+
+    /* Píldoras de Categoría limpias */
+    .category-pills-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 2px;
+    }
+    .category-pills-bar::-webkit-scrollbar { display: none; }
+    .cat-pill {
+      background: #0c0c10 !important;
+      color: #a1a1aa !important;
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      border-radius: 9999px !important;
+      padding: 7px 16px !important;
+      font-size: 12px !important;
+      font-weight: 600 !important;
+      transition: all 0.2s ease !important;
+    }
+    .cat-pill:hover {
+      border-color: var(--gold-primary) !important;
+      color: #ffffff !important;
+    }
+    .cat-pill.active {
+      background: #181820 !important;
+      border: 1.5px solid var(--gold-primary) !important;
+      color: #ffffff !important;
+      font-weight: 700 !important;
+      box-shadow: 0 0 16px rgba(212, 175, 55, 0.25) !important;
+    }
+    .cat-pill.active .pill-count {
+      background: var(--gold-primary) !important;
+      color: #060608 !important;
+      font-weight: 800 !important;
+    }
+
+    /* Encabezados de sección minimalistas */
+    .section-header-banner {
+      background: transparent !important;
+      border: none !important;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2) !important;
+      border-radius: 0 !important;
+      padding: 14px 4px !important;
+      margin: 36px 0 18px 0 !important;
+      box-shadow: none !important;
+    }
+    .section-title {
+      font-size: 17px !important;
+      letter-spacing: 1px !important;
+      font-weight: 800 !important;
+    }
+    .section-num-tag {
+      background: rgba(212, 175, 55, 0.08) !important;
+      border: 1px solid rgba(212, 175, 55, 0.2) !important;
+      color: var(--gold-light) !important;
+      font-size: 11px !important;
+    }
+
+    /* Tarjetas de Producto limpias, refinadas, de lujo */
+    .card {
+      background: #0b0b10 !important;
+      border: 1px solid rgba(255, 255, 255, 0.06) !important;
+      border-radius: 16px !important;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.5) !important;
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s, box-shadow 0.3s !important;
+    }
+    .card:hover {
+      transform: translateY(-4px) !important;
+      border-color: rgba(212, 175, 55, 0.45) !important;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.8), 0 0 20px rgba(212, 175, 55, 0.15) !important;
+    }
+    .card-img-wrap {
+      background: #000000 !important;
+      border-radius: 15px 15px 0 0 !important;
+    }
+    .card-info {
+      padding: 12px 14px !important;
+    }
+    .card-title {
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      color: #f4f4f5 !important;
+      line-height: 1.35 !important;
+    }
+    .card-price-row {
+      margin-top: 8px !important;
+    }
+    .card-price {
+      font-family: 'Space Grotesk', sans-serif !important;
+      font-size: 15px !important;
+      font-weight: 800 !important;
+      color: var(--gold-light) !important;
+    }
+    .btn-add-cart {
+      background: #181820 !important;
+      border: 1px solid rgba(212, 175, 55, 0.35) !important;
+      color: #ffffff !important;
+      font-weight: 700 !important;
+      border-radius: 10px !important;
+      transition: all 0.2s !important;
+    }
+    .btn-add-cart:hover {
+      background: var(--gold-primary) !important;
+      color: #060608 !important;
+      border-color: var(--gold-primary) !important;
     }
 
   </style>
@@ -1726,16 +2008,19 @@
   <div class="toast" id="toastMsg">✅ Prenda agregada al pedido</div>
 
   <!-- BARRA SUPERIOR DE ANUNCIO PARA CLIENTES (EDICIÓN NAVIDAD ELEGANTE) -->
+    <!-- BARRA SUPERIOR DE ANUNCIO DE LUJO (NAVIDAD ELEGANTE) -->
   <header class="top-announcement holiday-announcement">
-    <span class="ticker-pulse">
-      <span class="pulse-dot holiday-dot"></span>
-      🎄 CREWSTORE • ESPECIAL NAVIDAD & ESTRENOS 2026
-    </span>
-    <span>✨ TUS AGUINALDOS CON PAGO CONTRAENTREGA • ENVÍOS A TODA COLOMBIA 🎁</span>
-    <span>PEDIDOS DIRECTOS A WHATSAPP 📲</span>
+    <div class="announcement-content">
+      <span class="ticker-pulse">
+        <span class="pulse-dot holiday-dot"></span>
+        CREWSTORE • DROP NAVIDEÑO 2026
+      </span>
+      <span class="announcement-highlight">✨ TUS AGUINALDOS CON PAGO CONTRAENTREGA EN BUCARAMANGA • ENVÍOS A TODA COLOMBIA 🎁</span>
+      <span class="announcement-wa">PEDIDOS A WHATSAPP: 317 012 8692 📲</span>
+    </div>
   </header>
 
-  <!-- NAVEGACIÓN DE LUJO -->
+  <!-- NAVEGACIÓN BOUTIQUE DE LUJO -->
   <nav class="navbar">
     <div class="container nav-content">
       <div class="brand" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
@@ -1750,7 +2035,7 @@
 
       <div class="nav-actions">
         <button class="btn-cart-nav" onclick="openCartDrawer()">
-          <span>🛒 Mi Pedido</span>
+          <span>🛍️ Mi Pedido</span>
           <span class="badge-count" id="cartCountBadge">0</span>
         </button>
       </div>
@@ -1759,97 +2044,38 @@
 
   <!-- CONTENEDOR PRINCIPAL -->
   <main class="container" style="flex-grow: 1;">
-    
-    <!-- HERO EDITORIAL & 3D ALBUM SHOWCASE -->
-    <section class="hero-editorial">
-      <div class="hero-grid">
-        <!-- Columna Izquierda: Información Editorial -->
-        <div class="hero-content">
-          <div class="hero-tag-wrap holiday-tag-wrap">
-            <span style="font-size: 13px;">🎄</span>
-            <span class="hero-tag-text">HOLIDAY SPECIAL // ESTRENOS DE NAVIDAD & FIN DE AÑO</span>
-          </div>
 
-          <h1 class="hero-title">
-            CREWSTORE<br>
-            <span class="gold-accent">EDICIÓN NAVIDAD 2026</span>
-          </h1>
+    <!-- HERO EDITORIAL DE LUJO: LIMPIO, RESPIRO, ALTA GAMA -->
+    <section class="hero-luxury-holiday">
+      <div class="hero-holiday-badge">
+        <span class="sparkle-star">✦</span>
+        <span>HOLIDAY DROP 2026 • EDICIÓN ESPECIAL</span>
+        <span class="sparkle-star">✦</span>
+      </div>
 
-          <p class="hero-desc">
-            Viste exclusivo estas fiestas. La mejor selección de streetwear importado, camisetas retro de colección, polos 1.1 y siluetas urbanas. Elige tu estreno de Navidad o el regalo perfecto con entrega rápida y pago contraentrega en Bucaramanga y a toda Colombia.
-          </p>
+      <h1 class="hero-holiday-title">
+        ESTRENOS DE NAVIDAD & REGALOS DE LUJO
+      </h1>
 
-          <div class="hero-badges-row">
-            <span class="hero-spec-badge">
-              <span>👕</span> <strong id="heroTotalCount">431</strong> Prendas en Catálogo
-            </span>
-            <span class="hero-spec-badge">
-              <span>⚡</span> Calidad 1.1 Importada
-            </span>
-            <span class="hero-spec-badge">
-              <span>🚚</span> Contraentrega Colombia
-            </span>
-            <span class="hero-spec-badge">
-              <span>📲</span> <strong id="heroWhatsAppText">317 012 8692</strong>
-            </span>
-          </div>
+      <p class="hero-holiday-subtitle">
+        Moda urbana de corte internacional, camisetas retro de colección, polos 1.1 y básicos exclusivos.<br class="hide-mobile">
+        Envíos rápidos y pago contraentrega en Bucaramanga y a toda Colombia.
+      </p>
 
-          <div class="hero-cta-group">
-            <button class="btn-hero-primary" onclick="document.getElementById('sectionsContainer').scrollIntoView({ behavior: 'smooth' })">
-              Explorar Drops ⚡
-            </button>
-            <button class="btn-hero-secondary" onclick="openCartDrawer()">
-              Ver Mi Pedido 🛍️
-            </button>
-          </div>
+      <div class="hero-holiday-highlights">
+        <div class="holiday-pill">
+          <span>🎄</span>
+          <span>Entrega garantizada para estrenos</span>
         </div>
-
-        <!-- Columna Derecha: 3D Floating Album Lookbook con PRENDAS REALES DEL CATÁLOGO (Inspirado en Spotify / The Weeknd imagen) -->
-        <div class="hero-deck-wrap" id="heroDeckWrap">
-          <div class="hero-deck-card" id="heroDeckCard">
-            <div class="deck-img-wrap" onclick="openHeroDeckModal()">
-              <img id="deckMainImg" src="products/item_1.jpg" alt="Prenda Disponible en Catálogo" class="deck-img" onerror="this.src='logo.jpg'">
-              <span class="deck-tag-floating" id="deckCodeTag">// REF-001 • EN CATÁLOGO</span>
-              <span class="deck-tag-coords" id="deckStockTag">DISPONIBLE EN BODEGA</span>
-              <div class="deck-angle-pills" id="deckAnglePills">
-                <button class="deck-angle-btn active" onclick="setDeckAngle(0, event)">Frente</button>
-                <button class="deck-angle-btn" onclick="setDeckAngle(1, event)">Espalda</button>
-              </div>
-            </div>
-            <div class="deck-player-bar">
-              <div class="player-track-info" style="cursor: pointer;" onclick="openHeroDeckModal()">
-                <div class="player-play-icon" id="deckPlayBtn" onclick="toggleDeckAutoplay(event)">▶</div>
-                <div>
-                  <div class="player-title" id="deckProdName">Camiseta River Plate Beisbolera 001</div>
-                  <div class="player-sub" id="deckProdPrice">$85.000 COP • Drop Oficial 2026</div>
-                </div>
-              </div>
-              <div style="display: flex; align-items: center; gap: 8px;">
-                <div class="deck-nav-btns">
-                  <button class="deck-btn-nav" onclick="prevDeckItem(event)" title="Prenda Anterior">◀</button>
-                  <button class="deck-btn-nav" onclick="nextDeckItem(event)" title="Siguiente Prenda">▶</button>
-                </div>
-                <button class="btn-order-deck" onclick="openHeroDeckModal()">Pedir 🛍️</button>
-              </div>
-            </div>
-          </div>
+        <div class="holiday-pill">
+          <span>🐆</span>
+          <span>70+ Joyas del Atlético Bucaramanga</span>
+        </div>
+        <div class="holiday-pill">
+          <span>🛵</span>
+          <span>Pago Contraentrega en Bucaramanga</span>
         </div>
       </div>
-    </section>
-
-    <!-- BANNER DE COMBOS PROMOCIONALES -->
-    <section id="promoBasketsSection" class="promo-basket">
-      <div style="display: flex; align-items: center; gap: 14px;">
-        <div style="font-size: 28px; background: rgba(212, 175, 55, 0.12); padding: 8px 12px; border-radius: 12px; border: 1px solid var(--border-gold);">🎁</div>
-        <div>
-          <div class="promo-tag" id="promoBasketTag">OFERTA EXCLUSIVA // COMBOS URBANOS</div>
-          <div class="promo-title" id="promoBasketTitle">¡Arma tu Combo de 2 o 3 Prendas y aprovecha precios especiales!</div>
-          <div class="promo-sub" id="promoBasketSub">Combina tus referencias, colores y tallas favoritas en un solo pedido coordinado por WhatsApp.</div>
-        </div>
-      </div>
-      <button onclick="openCartDrawer()" class="btn-promo">
-        Ver mi Pedido 🛍️
-      </button>
     </section>
 
     <!-- BARRA PEGAJOSA: BUSCADOR + SECCIONES -->
