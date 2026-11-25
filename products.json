@@ -11303,24 +11303,22 @@
       "Negro",
       "Blanco"
     ],
-    "editorialImage": "products/item_440_2.jpg",
+    "editorialImage": "products/item_414_leona.jpg",
     "id": 414,
-    "image": "products/item_440.jpg",
+    "image": "products/item_414_hit.jpg",
     "images": [
-      "products/item_440.jpg",
-      "products/item_440_2.jpg",
-      "products/item_440_3.jpg"
+      "products/item_414_hit.jpg",
+      "products/item_414_leona.jpg",
+      "products/item_414_cristal.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Body Bebé Atlético Bucaramanga #10 414",
+    "marginPercent": 35,
+    "name": "Mamelucos Body Bebé Atlético Bucaramanga (HIT / Leona / Cristal Oro) 414",
     "salePrice": 43000,
     "sizes": [
-      "S",
-      "M",
-      "L",
-      "XL"
+      "0-12 meses",
+      "12-18 meses"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 28000
   },
   {
     "active": true,
