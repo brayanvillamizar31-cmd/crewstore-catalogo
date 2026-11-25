@@ -15453,6 +15453,13 @@
         pill.classList.toggle('active', pill.dataset.cat === catId);
       });
       renderSectionsAndProducts();
+
+      const sc = document.getElementById('sectionsContainer');
+      if (sc) {
+        const yOffset = -100;
+        const y = sc.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+      }
     }
 
     function updateCategoryCounts() {
