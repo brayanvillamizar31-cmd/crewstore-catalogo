@@ -7441,18 +7441,22 @@
       "products/item_295_3.jpg",
       "products/item_295_4.jpg",
       "products/item_295_5.jpg",
-      "products/item_295_6.jpg"
+      "products/item_295_6.jpg",
+      "products/item_474_1.jpg",
+      "products/item_474_2.jpg",
+      "products/item_474_3.jpg"
     ],
     "marginPercent": 45,
-    "name": "Camiseta Atlético Bucaramanga Rosada 276",
-    "salePrice": 90000,
+    "name": "Camiseta Caballero Atlético Bucaramanga Rosada 276",
+    "salePrice": 70000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 55000
   },
   {
     "active": true,
@@ -13012,5 +13016,33 @@
       "products/item_473_3.jpg"
     ],
     "editorialImage": null
+  },
+  {
+    "id": 474,
+    "code": "REF-474",
+    "name": "Camiseta Dama Atlético Bucaramanga Rosada 474",
+    "category": "Atlético Bucaramanga",
+    "supplierPrice": 55000,
+    "salePrice": 70000,
+    "marginPercent": 21,
+    "bagCharge": 0,
+    "active": true,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Rosado",
+      "Blanco"
+    ],
+    "image": "products/item_474_1.jpg",
+    "images": [
+      "products/item_474_1.jpg",
+      "products/item_474_2.jpg",
+      "products/item_474_3.jpg"
+    ],
+    "editorialImage": "products/item_474_2.jpg"
   }
 ]
