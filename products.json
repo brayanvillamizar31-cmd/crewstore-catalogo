@@ -7562,26 +7562,35 @@
     "category": "Atlético Bucaramanga",
     "code": "REF-280",
     "colors": [
-      "Amarillo",
-      "Verde"
+      "Verde/Amarillo",
+      "Rosa",
+      "Morado"
     ],
-    "editorialImage": "products/item_299_2.jpg",
+    "editorialImage": "products/item_299_6.jpg",
     "id": 280,
     "image": "products/item_299.jpg",
     "images": [
       "products/item_299.jpg",
-      "products/item_299_2.jpg"
+      "products/item_299_2.jpg",
+      "products/item_299_3.jpg",
+      "products/item_299_4.jpg",
+      "products/item_299_5.jpg",
+      "products/item_299_6.jpg",
+      "products/item_299_7.jpg",
+      "products/item_299_8.jpg",
+      "products/item_299_9.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Chaqueta Atlético Bucaramanga Amarilla y Verde 280",
-    "salePrice": 120000,
+    "marginPercent": 13,
+    "name": "Buso Chaqueta Atlético Bucaramanga Tela Bioto (Verde, Rosa, Morado) 280",
+    "salePrice": 115000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 100000
   },
   {
     "active": true,
