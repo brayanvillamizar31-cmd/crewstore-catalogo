@@ -13372,5 +13372,35 @@
       "XL"
     ],
     "supplierPrice": 100000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Atlético Bucaramanga",
+    "code": "REF-485",
+    "colors": [
+      "Amarillo",
+      "Verde"
+    ],
+    "editorialImage": "products/item_485_2.jpg",
+    "id": 485,
+    "image": "products/item_485_1.jpg",
+    "images": [
+      "products/item_485_1.jpg",
+      "products/item_485_2.jpg",
+      "products/item_485_3.jpg",
+      "products/item_485_4.jpg"
+    ],
+    "marginPercent": 20,
+    "name": "Camiseta Retro Búcaros Rayas Amarillo y Verde Hincha Oficial 485",
+    "salePrice": 75000,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 60000
   }
 ]
