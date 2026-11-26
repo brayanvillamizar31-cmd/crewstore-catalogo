@@ -10710,16 +10710,17 @@ window.CATALOG_PRODUCTS = [
     "images": [
       "products/item_418.jpg"
     ],
-    "marginPercent": 45,
+    "marginPercent": 19,
     "name": "Camiseta Retro Atlético Bucaramanga Freskaleche Azul #10 392",
     "salePrice": 80000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 65000
   },
   {
     "active": true,
@@ -13233,5 +13234,33 @@ window.CATALOG_PRODUCTS = [
       "2XL"
     ],
     "supplierPrice": 60000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Atlético Bucaramanga",
+    "code": "REF-481",
+    "colors": [
+      "Blanco",
+      "Amarillo",
+      "Verde"
+    ],
+    "editorialImage": null,
+    "id": 481,
+    "image": "products/item_481.jpg",
+    "images": [
+      "products/item_481.jpg"
+    ],
+    "marginPercent": 19,
+    "name": "Camiseta Retro Atlético Bucaramanga Freskaleche Blanca #10 481",
+    "salePrice": 80000,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 65000
   }
 ];
