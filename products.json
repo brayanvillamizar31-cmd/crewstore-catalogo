@@ -7712,16 +7712,17 @@
       "products/item_304_3.jpg",
       "products/item_304_4.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Camiseta Atlético Bucaramanga Amarilla Titular 285",
+    "marginPercent": 17,
+    "name": "Camiseta Atlético Bucaramanga Local Sin Patrocinio Sambueza #10 285",
     "salePrice": 90000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 75000
   },
   {
     "active": true,
