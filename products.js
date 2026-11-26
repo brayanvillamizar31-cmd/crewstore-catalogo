@@ -7924,34 +7924,35 @@ window.CATALOG_PRODUCTS = [
     "category": "Bermudas & Shorts",
     "code": "REF-293",
     "colors": [
-      "Negro",
-      "Azul",
+      "Rojo",
       "Beige",
-      "Gris"
+      "Verde Pino",
+      "Azul Marino",
+      "Verde Menta",
+      "Negro"
     ],
-    "editorialImage": "products/item_312_2.jpg",
+    "editorialImage": "products/item_312_6.jpg",
     "id": 293,
     "image": "products/item_312.jpg",
     "images": [
-      "products/item_312.jpg",
+      "products/item_312_1.jpg",
       "products/item_312_2.jpg",
       "products/item_312_3.jpg",
       "products/item_312_4.jpg",
       "products/item_312_5.jpg",
-      "products/item_312_6.jpg",
-      "products/item_312_7.jpg",
-      "products/item_312_8.jpg"
+      "products/item_312_6.jpg"
     ],
-    "marginPercent": 45,
-    "name": "Pantalonetas Deportivas Jordan 293",
+    "marginPercent": 20,
+    "name": "Pantaloneta Punta Diamante Jordan (Pedir 1 Talla Más) 293",
     "salePrice": 75000,
     "sizes": [
-      "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL",
+      "3XL"
     ],
-    "supplierPrice": 45000
+    "supplierPrice": 60000
   },
   {
     "active": true,
