@@ -13268,5 +13268,37 @@ window.CATALOG_PRODUCTS = [
       "2XL"
     ],
     "supplierPrice": 65000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Atlético Bucaramanga",
+    "code": "REF-482",
+    "colors": [
+      "Amarillo",
+      "Verde",
+      "Blanco",
+      "Negro"
+    ],
+    "editorialImage": "products/item_482_2.jpg",
+    "id": 482,
+    "image": "products/item_482_1.jpg",
+    "images": [
+      "products/item_482_1.jpg",
+      "products/item_482_2.jpg",
+      "products/item_482_3.jpg",
+      "products/item_482_4.jpg"
+    ],
+    "marginPercent": 20,
+    "name": "Camiseta Dama Atlético Bucaramanga Calidad 1.1 (Amarilla, Verde, Blanca, Negra) 482",
+    "salePrice": 75000,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 60000
   }
 ];
