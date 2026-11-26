@@ -13491,5 +13491,34 @@
       "38"
     ],
     "supplierPrice": 85000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Bermudas & Shorts",
+    "code": "REF-489",
+    "colors": [
+      "Negro (DSQ 2163)",
+      "Negro (DSQ 2162)"
+    ],
+    "editorialImage": "products/item_489_2.jpg",
+    "id": 489,
+    "image": "products/item_489_1.jpg",
+    "images": [
+      "products/item_489_1.jpg",
+      "products/item_489_2.jpg",
+      "products/item_489_3.jpg",
+      "products/item_489_4.jpg"
+    ],
+    "marginPercent": 15,
+    "name": "Bermuda Jean Licrada DQS Quarred2 489",
+    "salePrice": 103000,
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "supplierPrice": 88000
   }
 ]
