@@ -13402,5 +13402,34 @@
       "2XL"
     ],
     "supplierPrice": 60000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Atlético Bucaramanga",
+    "code": "REF-486",
+    "colors": [
+      "Verde",
+      "Amarillo"
+    ],
+    "editorialImage": "products/item_486_2.jpg",
+    "id": 486,
+    "image": "products/item_486_1.jpg",
+    "images": [
+      "products/item_486_1.jpg",
+      "products/item_486_2.jpg"
+    ],
+    "marginPercent": 25,
+    "name": "Conjunto Atlético Bucaramanga para Niños 486",
+    "salePrice": 60000,
+    "sizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "supplierPrice": 45000
   }
 ]
