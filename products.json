@@ -13678,5 +13678,136 @@
       "XL"
     ],
     "supplierPrice": 75000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Buzos & Chaquetas",
+    "code": "REF-495",
+    "colors": [
+      "Blanco",
+      "Negro"
+    ],
+    "editorialImage": "products/item_495_2.jpg",
+    "id": 495,
+    "image": "products/item_495_1.jpg",
+    "images": [
+      "products/item_495_1.jpg",
+      "products/item_495_2.jpg"
+    ],
+    "marginPercent": 15,
+    "name": "Buso Adidas Geométrico 3D Relief Tela Fría 1.1 495",
+    "salePrice": 100000,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 85000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Buzos & Chaquetas",
+    "code": "REF-496",
+    "colors": [
+      "Blanco",
+      "Negro"
+    ],
+    "editorialImage": "products/item_496_2.jpg",
+    "id": 496,
+    "image": "products/item_496_1.jpg",
+    "images": [
+      "products/item_496_1.jpg",
+      "products/item_496_2.jpg"
+    ],
+    "marginPercent": 15,
+    "name": "Buso Chrome Hearts Relief Tela Fría 1.1 496",
+    "salePrice": 100000,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 85000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Buzos & Chaquetas",
+    "code": "REF-497",
+    "colors": [
+      "Negro",
+      "Blanco"
+    ],
+    "editorialImage": "products/item_497_2.jpg",
+    "id": 497,
+    "image": "products/item_497_1.jpg",
+    "images": [
+      "products/item_497_1.jpg",
+      "products/item_497_2.jpg"
+    ],
+    "marginPercent": 15,
+    "name": "Buso Louis Vuitton Marque Déposée Tela Fría 1.1 497",
+    "salePrice": 100000,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 85000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Buzos & Chaquetas",
+    "code": "REF-498",
+    "colors": [
+      "Negro"
+    ],
+    "editorialImage": "products/item_498_1.jpg",
+    "id": 498,
+    "image": "products/item_498_1.jpg",
+    "images": [
+      "products/item_498_1.jpg"
+    ],
+    "marginPercent": 15,
+    "name": "Buso Loro Piana Escudo Italiano Tela Fría 1.1 498",
+    "salePrice": 100000,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 85000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Buzos & Chaquetas",
+    "code": "REF-499",
+    "colors": [
+      "Gris"
+    ],
+    "editorialImage": "products/item_499_1.jpg",
+    "id": 499,
+    "image": "products/item_499_1.jpg",
+    "images": [
+      "products/item_499_1.jpg"
+    ],
+    "marginPercent": 15,
+    "name": "Buso Dolce & Gabbana Placa Milano Tela Fría 1.1 499",
+    "salePrice": 100000,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 85000
   }
 ]
