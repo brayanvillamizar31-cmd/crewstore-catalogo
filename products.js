@@ -901,14 +901,15 @@ window.CATALOG_PRODUCTS = [
     "images": [
       "products/item_34.jpg"
     ],
-    "marginPercent": 45,
+    "marginPercent": 25,
     "name": "Camisilla Esqueleto Bucaramanga Cristal Oro Blanca #10 034",
     "salePrice": 60000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
     "supplierPrice": 45000
   },
@@ -928,14 +929,15 @@ window.CATALOG_PRODUCTS = [
     "images": [
       "products/item_35.jpg"
     ],
-    "marginPercent": 45,
+    "marginPercent": 25,
     "name": "Camisilla Esqueleto Bucaramanga Leona Blanca y Amarilla 035",
     "salePrice": 60000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
     "supplierPrice": 45000
   },
@@ -954,14 +956,15 @@ window.CATALOG_PRODUCTS = [
     "images": [
       "products/item_36.jpg"
     ],
-    "marginPercent": 45,
+    "marginPercent": 25,
     "name": "Camisilla Esqueleto Bucaramanga Mac Pollo #23 036",
     "salePrice": 60000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
     "supplierPrice": 45000
   },
@@ -1642,14 +1645,15 @@ window.CATALOG_PRODUCTS = [
     "images": [
       "products/item_62.jpg"
     ],
-    "marginPercent": 45,
+    "marginPercent": 25,
     "name": "Camisilla Esqueleto Bucaramanga Malta Leona Rayas 062",
     "salePrice": 60000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
     "supplierPrice": 45000
   },
@@ -1694,14 +1698,15 @@ window.CATALOG_PRODUCTS = [
     "images": [
       "products/item_64.jpg"
     ],
-    "marginPercent": 45,
+    "marginPercent": 25,
     "name": "Camisilla Esqueleto Bucaramanga Cristal Oro Blanca 064",
     "salePrice": 60000,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL"
+      "XL",
+      "2XL"
     ],
     "supplierPrice": 45000
   },
