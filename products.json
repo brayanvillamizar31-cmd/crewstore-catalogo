@@ -13582,5 +13582,101 @@
       "XL"
     ],
     "supplierPrice": 78000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Polos Deportivas",
+    "code": "REF-492",
+    "colors": [
+      "Beige",
+      "Azul Marino",
+      "Negro",
+      "Azul Oscuro",
+      "Blanco",
+      "Crema",
+      "Gris Oscuro",
+      "Rosa",
+      "Azul Celeste",
+      "Negro Metálico"
+    ],
+    "editorialImage": "products/item_492_2.jpg",
+    "id": 492,
+    "image": "products/item_492_1.jpg",
+    "images": [
+      "products/item_492_1.jpg",
+      "products/item_492_2.jpg",
+      "products/item_492_3.jpg",
+      "products/item_492_4.jpg",
+      "products/item_492_5.jpg",
+      "products/item_492_6.jpg",
+      "products/item_492_7.jpg",
+      "products/item_492_8.jpg",
+      "products/item_492_9.jpg",
+      "products/item_492_10.jpg"
+    ],
+    "marginPercent": 17,
+    "name": "Polo Tela Galleta Lacoste Importada 492",
+    "salePrice": 90000,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 75000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Polos Deportivas",
+    "code": "REF-493",
+    "colors": [
+      "Beige",
+      "Gris Oscuro",
+      "Azul Marino"
+    ],
+    "editorialImage": "products/item_493_2.jpg",
+    "id": 493,
+    "image": "products/item_493_1.jpg",
+    "images": [
+      "products/item_493_1.jpg",
+      "products/item_493_2.jpg",
+      "products/item_493_3.jpg"
+    ],
+    "marginPercent": 17,
+    "name": "Polo Tela Galleta Monastery Importada 493",
+    "salePrice": 90000,
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "supplierPrice": 75000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Polos Deportivas",
+    "code": "REF-494",
+    "colors": [
+      "Azul Celeste"
+    ],
+    "editorialImage": "products/item_494_1.jpg",
+    "id": 494,
+    "image": "products/item_494_1.jpg",
+    "images": [
+      "products/item_494_1.jpg"
+    ],
+    "marginPercent": 17,
+    "name": "Polo Tela Galleta Armani Exchange A|X Importada 494",
+    "salePrice": 90000,
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "supplierPrice": 75000
   }
 ]
