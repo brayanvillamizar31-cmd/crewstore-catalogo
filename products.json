@@ -13431,5 +13431,31 @@
       "16"
     ],
     "supplierPrice": 45000
+  },
+  {
+    "active": true,
+    "bagCharge": 0,
+    "category": "Conjuntos & Streetwear",
+    "code": "REF-487",
+    "colors": [
+      "Negro",
+      "Azul Oscuro",
+      "Verde Militar"
+    ],
+    "editorialImage": "products/item_487_2.jpg",
+    "id": 487,
+    "image": "products/item_487_1.jpg",
+    "images": [
+      "products/item_487_1.jpg",
+      "products/item_487_2.jpg",
+      "products/item_487_3.jpg"
+    ],
+    "marginPercent": 30,
+    "name": "Gorra República de Colombia Bordada 487",
+    "salePrice": 50000,
+    "sizes": [
+      "Talla Única"
+    ],
+    "supplierPrice": 35000
   }
 ]
